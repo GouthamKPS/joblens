@@ -1,4 +1,4 @@
-# Resume-Based Job Recommendation System
+# JobLens : A Resume-Based Job Recommendation System
 
 An AI-powered application that recommends relevant job
 opportunities based on a candidate's resume.
