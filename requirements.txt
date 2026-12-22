@@ -1,0 +1,10 @@
+psycopg[binary]
+pgvector
+python-dotenv
+pandas
+sentence-transformers
+langchain-text-splitters
+pydantic
+google-genai
+pymupdf
+pymupdf4llm
