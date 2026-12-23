@@ -1,3 +1,6 @@
+import argparse
+import time
+
 import pandas as pd
 
 from chunking import build_chunk_texts
@@ -10,8 +13,10 @@ JOB_COLUMNS = [
     "description", "listed_at", "expires_at", "content_hash",
 ]
 
-def load_jobs(path):
+def load_jobs(path,limit=None):
     df = pd.read_csv(path, dtype={"external_id":str})
+    if limit:
+        df = df.head(limit)
     df = df[JOB_COLUMNS].astype(object)
     df = df.where(pd.notna(df),None)
     return df.to_dict("records")
@@ -40,12 +45,25 @@ def ingest_batch(conn,jobs):
     return len(pending), skipped, len(all_texts)
 
 def main():
-    jobs = load_jobs("jobs.csv")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--csv",default="jobs.csv")
+    parser.add_argument("--limit",type=int,default=None)
+    parser.add_argument("--batch-size",type=int,default=50)
+    args = parser.parse_args()
 
+    jobs = load_jobs(args.csv, args.limit)
+    print(f"Loaded {len(jobs):,} jobs from {args.csv}")
+
+    written = skipped = chunks = 0
+    start = time.time()
     with get_connection() as conn:
-        written, skipped, chunks = ingest_batch(conn,jobs)
-
-    print(f"Written {written}, skipped {skipped}, chunks {chunks}")
+        for i in range(0,len(jobs),args.batch_size):
+            w,s,c = ingest_batch(conn,jobs[i:i+args.batch_size])
+            written, skipped, chunks = written + w, skipped + s, chunks + c
+            done = min(i + args.batch_size, len(jobs))
+            print(f"{done:>6,}/{len(jobs):,} jobs | written {written:,} | skipped {skipped:,} | "
+                  f"chunks {chunks:,} | {time.time() - start:,.0f}s")
+        print("Done")
 
 if __name__ == "__main__":
     main()
