@@ -1,8 +1,14 @@
-"""Turn a ResumeProfile into search requests, run retrieval, and fuse the results."""
+"""Turn a ResumeProfile into search requests, run retrieval, adjust for seniority, and rank.
+
+build_queries is a pure function (no database, no model), so it is easy to test.
+"""
 from collections import OrderedDict
 
-MAX_KEYWORDS = 12     
-MAX_QUERY_SKILLS = 10   
+from levels import adjust
+
+MAX_KEYWORDS = 12        # skills sent to the keyword search
+MAX_QUERY_SKILLS = 10    # skills written into the text that gets embedded
+CANDIDATE_POOL = 40      # jobs kept after fusion, before the seniority adjustment
 
 LEVEL_PHRASES = {
     "internship": "Internship or entry-level",
@@ -22,7 +28,7 @@ def build_queries(profile):
     level = LEVEL_PHRASES[profile.experience_level]
 
     queries = []
-    for role in profile.target_roles or [""]:      
+    for role in profile.target_roles or [""]:       # no roles: a single generic query
         head = " ".join(part for part in (level, role) if part) or "Software role"
         parts = [f"{head}."]
         if profile.skills:
@@ -33,41 +39,46 @@ def build_queries(profile):
     return queries
 
 
-def fuse_job_lists(named_lists, k=60):
-    """Reciprocal Rank Fusion over lists of jobs (one list per search request).
+def apply_level_adjustment(conn, jobs, candidate_level):
+    """Multiply each job's score by a seniority factor from its title and full description."""
+    if not jobs or candidate_level == "unknown":
+        for job in jobs:
+            job["score"], job["level_note"] = job["rrf_score"], []
+        return jobs
 
-    Each job needs job_id, title, company_name, location and evidence (a list of chunk dicts).
+    with conn.cursor() as cur:
+        cur.execute("select id, description from jobs where id = any(%s::bigint[])",
+                    ([j["job_id"] for j in jobs],))
+        descriptions = dict(cur.fetchall())
+
+    for job in jobs:
+        mult, reasons = adjust(candidate_level, job["title"], descriptions.get(job["job_id"], ""))
+        job["score"] = job["rrf_score"] * mult
+        job["level_note"] = reasons
+    return sorted(jobs, key=lambda j: (-j["score"], j["job_id"]))
+
+
+def search_for_profile(conn, profile, top_k=10, no_of_chunks=80, level_aware=True):
+    """Retrieve and rank jobs for a profile. Returns (queries, jobs).
+
+    One vector search per target role (the roles only change the embedded text), ONE keyword search
+    (the keywords are the same for every role), all fused with RRF, then adjusted for seniority.
     """
-    fused = {}
-    for name, jobs in named_lists.items():
-        for rank, job in enumerate(jobs, start=1):
-            entry = fused.setdefault(job["job_id"], {
-                "job_id": job["job_id"],
-                "title": job["title"],
-                "company_name": job["company_name"],
-                "location": job["location"],
-                "rrf_score": 0.0,
-                "by_query": {},     
-                "evidence": {},
-            })
-            entry["rrf_score"] += 1 / (k + rank)
-            entry["by_query"][name] = {"rank": rank, "retriever_ranks": job.get("ranks", {})}
-            for chunk in job["evidence"]:
-                entry["evidence"][chunk["chunk_id"]] = chunk
-
-    results = list(fused.values())
-    for job in results:
-        job["evidence"] = list(job["evidence"].values())
-    return sorted(results, key=lambda j: (-j["rrf_score"], j["job_id"]))
-
-
-def search_for_profile(conn, profile, top_k=10, per_query_k=20, no_of_chunks=80):
-    """Run hybrid search for every query built from the profile and fuse the lists. Returns (queries, jobs)."""
-    from search import hybrid_search      
+    from embeddings import embed_query
+    from search import collapse_chunks, keyword_search, reciprocal_rank_fusion, vector_search
 
     queries = build_queries(profile)
+
     named_lists = {}
     for i, q in enumerate(queries):
-        named_lists[f"q{i}"] = hybrid_search(conn, q["query_text"], q["keywords"], mode="hybrid",
-                                             top_k=per_query_k, no_of_chunks=no_of_chunks)
-    return queries, fuse_job_lists(named_lists)[:top_k]
+        chunks = vector_search(conn, embed_query(q["query_text"]), no_of_chunks)
+        named_lists[f"vector_q{i}"] = collapse_chunks(chunks)
+    named_lists["keyword"] = collapse_chunks(keyword_search(conn, queries[0]["keywords"], no_of_chunks))
+
+    jobs = reciprocal_rank_fusion(named_lists)[:CANDIDATE_POOL]
+    if level_aware:
+        jobs = apply_level_adjustment(conn, jobs, profile.experience_level)
+    else:
+        for job in jobs:
+            job["score"], job["level_note"] = job["rrf_score"], []
+    return queries, jobs[:top_k]
