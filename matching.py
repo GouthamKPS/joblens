@@ -2,6 +2,8 @@
 
 build_queries is a pure function (no database, no model), so it is easy to test.
 """
+import re
+
 from collections import OrderedDict
 
 from levels import adjust
@@ -18,6 +20,22 @@ LEVEL_PHRASES = {
     "unknown": "",
 }
 
+def posting_key(job):
+    norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+    return (norm(job["title"]), norm(job["company_name"]), norm(job["location"]))
+
+def merge_duplicates(jobs):
+    """jobs must be sorted best-first; keeps the best copy of each posting and records the others."""
+    kept, by_key = [], {}
+    for job in jobs:
+        key = posting_key(job)
+        if key in by_key:
+            by_key[key]["duplicate_job_ids"].append(job["job_id"])
+            continue
+        job["duplicate_job_ids"] = []
+        by_key[key] = job
+        kept.append(job)
+    return kept
 
 def build_queries(profile):
     """One search request per target role: {"role", "query_text", "keywords"}."""
@@ -75,7 +93,7 @@ def search_for_profile(conn, profile, top_k=10, no_of_chunks=200, level_aware=Tr
         named_lists[f"vector_q{i}"] = collapse_chunks(chunks)
     named_lists["keyword"] = collapse_chunks(keyword_search(conn, queries[0]["keywords"], no_of_chunks))
 
-    jobs = reciprocal_rank_fusion(named_lists)[:CANDIDATE_POOL]
+    jobs = merge_duplicates(reciprocal_rank_fusion(named_lists))[:CANDIDATE_POOL]
     if level_aware:
         jobs = apply_level_adjustment(conn, jobs, profile.experience_level)
     else:
