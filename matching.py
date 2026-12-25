@@ -8,7 +8,7 @@ from levels import adjust
 
 MAX_KEYWORDS = 12        # skills sent to the keyword search
 MAX_QUERY_SKILLS = 10    # skills written into the text that gets embedded
-CANDIDATE_POOL = 40      # jobs kept after fusion, before the seniority adjustment
+CANDIDATE_POOL = 100      # jobs kept after fusion, before the seniority adjustment
 
 LEVEL_PHRASES = {
     "internship": "Internship or entry-level",
@@ -58,7 +58,7 @@ def apply_level_adjustment(conn, jobs, candidate_level):
     return sorted(jobs, key=lambda j: (-j["score"], j["job_id"]))
 
 
-def search_for_profile(conn, profile, top_k=10, no_of_chunks=80, level_aware=True):
+def search_for_profile(conn, profile, top_k=10, no_of_chunks=200, level_aware=True):
     """Retrieve and rank jobs for a profile. Returns (queries, jobs).
 
     One vector search per target role (the roles only change the embedded text), ONE keyword search
