@@ -8,3 +8,6 @@ pydantic
 google-genai
 pymupdf
 pymupdf4llm
+fastapi
+uvicorn[standard]
+python-multipart
