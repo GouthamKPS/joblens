@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field
 
 from database import get_connection
 from embeddings import get_model
+from fit import FitAnalysisError, JobNotFoundError, NoJobTextError, analyze_fit, load_job_chunks
 from matching import search_for_profile
 from parse_resume import ResumeParseError, ResumeProfile, extract_resume_text, parse_resume_text
 
@@ -26,6 +27,7 @@ class Snippet(BaseModel):
 class SkillEvidence(BaseModel):
     skill: str
     evidence_chunk_id: int
+    quote: str
 
 class FitResponse(BaseModel):
     job_id: int
@@ -128,7 +130,7 @@ def parse_resume_endpoint(file: UploadFile = File(...)):
 def search_jobs(req: SearchRequest):
     try:
         with get_connection() as conn:
-            queries,jobs = search_for_profile(conn, req.profile, top_k=req.top_k)
+            queries, jobs = search_for_profile(conn, req.profile, top_k=req.top_k)
             meta = job_meta(conn, [j["job_id"] for j in jobs])
     except ValueError as e:
         raise HTTPException(422, str(e))
@@ -143,7 +145,23 @@ def search_jobs(req: SearchRequest):
 
 @router.post("/jobs/{job_id}/fit", response_model=FitResponse)
 def job_fit(job_id: int, req: FitRequest):
-    raise HTTPException(501, "Fit analysis is not implemented yet.")
+    try:
+        with get_connection() as conn:
+            title, chunks = load_job_chunks(conn, job_id)
+    except JobNotFoundError:
+        raise HTTPException(404, "Job not found.")
+    except NoJobTextError:
+        raise HTTPException(422, "This post has no text to analyse.")
+    except psycopg.Error:
+        log.warning("Database error during fit analysis", exc_info=True)
+        raise HTTPException(503, "The job database is unavailable. Pleaes try again.")
 
+    try:
+        result = analyze_fit(req.profile, title, chunks)
+    except (FitAnalysisError, genai_errors.APIError):
+        log.warning("Fit analysis failed", exc_info=True)
+        raise HTTPException(503, "Could not analyse this job right now. Please try again.")
+
+    return FitResponse(job_id=job_id, **result)
 app.include_router(router)
 
