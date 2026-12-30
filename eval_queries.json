@@ -1,0 +1,31 @@
+[
+  {"id": "q01", "type": "skills",   "query_text": "Entry-level machine learning engineer. Python, PyTorch, SQL, Docker. Interested in privacy-preserving and distributed ML.", "keywords": ["python", "pytorch", "sql", "docker", "machine learning"]},
+  {"id": "q02", "type": "skills",   "query_text": "Backend developer internship with Python, FastAPI and PostgreSQL", "keywords": ["python", "fastapi", "postgresql", "sql"]},
+  {"id": "q03", "type": "skills",   "query_text": "Junior full stack developer with JavaScript, React, Node.js and SQL", "keywords": ["javascript", "react", "node.js", "sql"]},
+  {"id": "q04", "type": "skills",   "query_text": "Data engineer with Python, SQL, Airflow and AWS", "keywords": ["python", "sql", "airflow", "aws", "etl"]},
+  {"id": "q05", "type": "skills",   "query_text": "Data analyst with SQL, Tableau and Excel", "keywords": ["sql", "tableau", "excel", "data analyst"]},
+  {"id": "q06", "type": "skills",   "query_text": "DevOps engineer with Kubernetes, Terraform and CI/CD pipelines on AWS", "keywords": ["kubernetes", "terraform", "ci/cd", "aws", "devops"]},
+  {"id": "q07", "type": "skills",   "query_text": "Java Spring Boot backend developer with microservices and Kafka", "keywords": ["java", "spring boot", "microservices", "kafka"]},
+  {"id": "q08", "type": "skills",   "query_text": ".NET C# developer building web applications on Azure", "keywords": [".net", "c#", "azure"]},
+  {"id": "q09", "type": "skills",   "query_text": "QA automation engineer with Selenium and test frameworks", "keywords": ["selenium", "test automation", "qa"]},
+
+  {"id": "q10", "type": "role",     "query_text": "machine learning intern", "keywords": ["machine learning", "intern"]},
+  {"id": "q11", "type": "role",     "query_text": "software engineering internship summer 2024", "keywords": ["software engineering", "intern", "internship"]},
+  {"id": "q12", "type": "role",     "query_text": "data science intern", "keywords": ["data science", "intern"]},
+  {"id": "q13", "type": "role",     "query_text": "entry level software engineer for new graduates", "keywords": ["entry level", "new grad", "software engineer", "junior"]},
+  {"id": "q14", "type": "role",     "query_text": "site reliability engineer", "keywords": ["site reliability", "sre"]},
+
+  {"id": "q15", "type": "semantic", "query_text": "make machine learning models run faster and cheaper in production", "keywords": ["inference", "mlops", "optimization", "model deployment"]},
+  {"id": "q16", "type": "semantic", "query_text": "build internal tools that help other engineers ship code more reliably", "keywords": ["developer tools", "platform engineering", "ci/cd", "automation"]},
+  {"id": "q17", "type": "semantic", "query_text": "work with large language models and retrieval augmented generation", "keywords": ["llm", "rag", "generative ai", "nlp"]},
+  {"id": "q18", "type": "semantic", "query_text": "turn messy business data into dashboards for executives", "keywords": ["dashboards", "reporting", "business intelligence", "power bi", "tableau"]},
+  {"id": "q19", "type": "semantic", "query_text": "write low-level software for devices with limited memory", "keywords": ["embedded", "firmware", "real-time"]},
+
+  {"id": "q20", "type": "exact",    "query_text": "C++ embedded software engineer", "keywords": ["c++", "embedded"]},
+  {"id": "q21", "type": "exact",    "query_text": "Google Cloud Platform BigQuery data pipelines", "keywords": ["gcp", "bigquery", "dataflow"]},
+  {"id": "q22", "type": "exact",    "query_text": "Snowflake and dbt data warehouse", "keywords": ["snowflake", "dbt", "data warehouse"]},
+  {"id": "q23", "type": "exact",    "query_text": "Rust systems programming", "keywords": ["rust"]},
+
+  {"id": "q24", "type": "vague",    "query_text": "an interesting job in tech", "keywords": []},
+  {"id": "q25", "type": "vague",    "query_text": "remote software jobs", "keywords": ["remote", "software"]}
+]
