@@ -1,0 +1,1746 @@
+{
+ "q01": {
+  "485": {
+   "vector": 1
+  },
+  "5951": {
+   "vector": 2,
+   "hybrid": 5
+  },
+  "5986": {
+   "vector": 3
+  },
+  "5079": {
+   "vector": 4,
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5078": {
+   "vector": 5,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5560": {
+   "vector": 6,
+   "keyword": 4,
+   "hybrid": 3
+  },
+  "5164": {
+   "vector": 7
+  },
+  "132": {
+   "vector": 8,
+   "hybrid": 4
+  },
+  "5641": {
+   "vector": 9,
+   "hybrid": 6
+  },
+  "2381": {
+   "vector": 10
+  },
+  "5104": {
+   "keyword": 3
+  },
+  "2120": {
+   "keyword": 5
+  },
+  "5374": {
+   "keyword": 6,
+   "hybrid": 7
+  },
+  "4818": {
+   "keyword": 7
+  },
+  "2291": {
+   "keyword": 8,
+   "hybrid": 9
+  },
+  "2597": {
+   "keyword": 9
+  },
+  "3196": {
+   "keyword": 10,
+   "hybrid": 8
+  },
+  "553": {
+   "hybrid": 10
+  }
+ },
+ "q02": {
+  "947": {
+   "vector": 1
+  },
+  "2177": {
+   "vector": 2,
+   "hybrid": 9
+  },
+  "3470": {
+   "vector": 3
+  },
+  "4939": {
+   "vector": 4,
+   "hybrid": 4
+  },
+  "2490": {
+   "vector": 5,
+   "hybrid": 2
+  },
+  "865": {
+   "vector": 6
+  },
+  "2433": {
+   "vector": 7
+  },
+  "5088": {
+   "vector": 8
+  },
+  "518": {
+   "vector": 9
+  },
+  "3063": {
+   "vector": 10
+  },
+  "3645": {
+   "keyword": 1
+  },
+  "4017": {
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "3529": {
+   "keyword": 3,
+   "hybrid": 7
+  },
+  "3935": {
+   "keyword": 4
+  },
+  "4844": {
+   "keyword": 5,
+   "hybrid": 3
+  },
+  "4408": {
+   "keyword": 6
+  },
+  "4792": {
+   "keyword": 7
+  },
+  "887": {
+   "keyword": 8
+  },
+  "2104": {
+   "keyword": 9
+  },
+  "2666": {
+   "keyword": 10
+  },
+  "3252": {
+   "hybrid": 5
+  },
+  "4229": {
+   "hybrid": 6
+  },
+  "3795": {
+   "hybrid": 8
+  },
+  "870": {
+   "hybrid": 10
+  }
+ },
+ "q03": {
+  "5649": {
+   "vector": 1,
+   "keyword": 10,
+   "hybrid": 2
+  },
+  "2996": {
+   "vector": 2,
+   "hybrid": 3
+  },
+  "5334": {
+   "vector": 3,
+   "hybrid": 8
+  },
+  "526": {
+   "vector": 4
+  },
+  "4684": {
+   "vector": 5,
+   "hybrid": 5
+  },
+  "606": {
+   "vector": 6
+  },
+  "5624": {
+   "vector": 7
+  },
+  "2713": {
+   "vector": 8,
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5443": {
+   "vector": 9
+  },
+  "4188": {
+   "vector": 10
+  },
+  "4560": {
+   "keyword": 1
+  },
+  "3779": {
+   "keyword": 3,
+   "hybrid": 9
+  },
+  "6054": {
+   "keyword": 4
+  },
+  "809": {
+   "keyword": 5
+  },
+  "1048": {
+   "keyword": 6,
+   "hybrid": 7
+  },
+  "2252": {
+   "keyword": 7
+  },
+  "3812": {
+   "keyword": 8,
+   "hybrid": 4
+  },
+  "4058": {
+   "keyword": 9,
+   "hybrid": 6
+  },
+  "4436": {
+   "hybrid": 10
+  }
+ },
+ "q04": {
+  "4934": {
+   "vector": 1,
+   "hybrid": 2
+  },
+  "4932": {
+   "vector": 2,
+   "hybrid": 3
+  },
+  "4792": {
+   "vector": 3,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "771": {
+   "vector": 4
+  },
+  "3809": {
+   "vector": 5,
+   "hybrid": 4
+  },
+  "2683": {
+   "vector": 6
+  },
+  "849": {
+   "vector": 7
+  },
+  "2843": {
+   "vector": 8
+  },
+  "4594": {
+   "vector": 9
+  },
+  "4309": {
+   "vector": 10
+  },
+  "2611": {
+   "keyword": 2
+  },
+  "4672": {
+   "keyword": 3,
+   "hybrid": 7
+  },
+  "5586": {
+   "keyword": 4
+  },
+  "4669": {
+   "keyword": 5
+  },
+  "2701": {
+   "keyword": 6
+  },
+  "6003": {
+   "keyword": 7
+  },
+  "3847": {
+   "keyword": 8
+  },
+  "4325": {
+   "keyword": 9
+  },
+  "823": {
+   "keyword": 10
+  },
+  "1006": {
+   "hybrid": 5
+  },
+  "4848": {
+   "hybrid": 6
+  },
+  "5614": {
+   "hybrid": 8
+  },
+  "172": {
+   "hybrid": 9
+  },
+  "4156": {
+   "hybrid": 10
+  }
+ },
+ "q05": {
+  "4685": {
+   "vector": 1,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "4041": {
+   "vector": 2,
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "4389": {
+   "vector": 3
+  },
+  "1069": {
+   "vector": 4,
+   "hybrid": 5
+  },
+  "3422": {
+   "vector": 5,
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "3598": {
+   "vector": 6,
+   "hybrid": 7
+  },
+  "5949": {
+   "vector": 7
+  },
+  "4393": {
+   "vector": 8
+  },
+  "4428": {
+   "vector": 9
+  },
+  "2088": {
+   "vector": 10
+  },
+  "5829": {
+   "keyword": 4
+  },
+  "4494": {
+   "keyword": 5
+  },
+  "3475": {
+   "keyword": 6
+  },
+  "4682": {
+   "keyword": 7,
+   "hybrid": 4
+  },
+  "5695": {
+   "keyword": 8
+  },
+  "4327": {
+   "keyword": 9
+  },
+  "483": {
+   "keyword": 10
+  },
+  "4980": {
+   "hybrid": 6
+  },
+  "6047": {
+   "hybrid": 8
+  },
+  "5537": {
+   "hybrid": 9
+  },
+  "531": {
+   "hybrid": 10
+  }
+ },
+ "q06": {
+  "5124": {
+   "vector": 1
+  },
+  "2685": {
+   "vector": 2,
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "989": {
+   "vector": 3
+  },
+  "4166": {
+   "vector": 4,
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5200": {
+   "vector": 5
+  },
+  "4453": {
+   "vector": 6,
+   "hybrid": 4
+  },
+  "2986": {
+   "vector": 7
+  },
+  "2735": {
+   "vector": 8
+  },
+  "2941": {
+   "vector": 9
+  },
+  "5252": {
+   "vector": 10
+  },
+  "5669": {
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "5891": {
+   "keyword": 4,
+   "hybrid": 8
+  },
+  "472": {
+   "keyword": 5
+  },
+  "2538": {
+   "keyword": 6,
+   "hybrid": 9
+  },
+  "2211": {
+   "keyword": 7,
+   "hybrid": 6
+  },
+  "616": {
+   "keyword": 8
+  },
+  "3613": {
+   "keyword": 9
+  },
+  "4995": {
+   "keyword": 10
+  },
+  "5244": {
+   "hybrid": 5
+  },
+  "3151": {
+   "hybrid": 7
+  },
+  "5231": {
+   "hybrid": 10
+  }
+ },
+ "q07": {
+  "4078": {
+   "vector": 1,
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "4246": {
+   "vector": 2,
+   "keyword": 7,
+   "hybrid": 2
+  },
+  "3798": {
+   "vector": 3,
+   "hybrid": 4
+  },
+  "5012": {
+   "vector": 4,
+   "keyword": 8,
+   "hybrid": 3
+  },
+  "5974": {
+   "vector": 5,
+   "hybrid": 5
+  },
+  "3744": {
+   "vector": 6,
+   "hybrid": 9
+  },
+  "682": {
+   "vector": 7
+  },
+  "4297": {
+   "vector": 8,
+   "hybrid": 8
+  },
+  "3901": {
+   "vector": 9
+  },
+  "2852": {
+   "vector": 10
+  },
+  "170": {
+   "keyword": 1
+  },
+  "5025": {
+   "keyword": 2,
+   "hybrid": 7
+  },
+  "199": {
+   "keyword": 4
+  },
+  "232": {
+   "keyword": 5
+  },
+  "5723": {
+   "keyword": 6
+  },
+  "2880": {
+   "keyword": 9
+  },
+  "2372": {
+   "keyword": 10,
+   "hybrid": 6
+  },
+  "3802": {
+   "hybrid": 10
+  }
+ },
+ "q08": {
+  "5431": {
+   "vector": 1,
+   "hybrid": 10
+  },
+  "4479": {
+   "vector": 2
+  },
+  "5377": {
+   "vector": 3
+  },
+  "4641": {
+   "vector": 4
+  },
+  "3202": {
+   "vector": 5,
+   "hybrid": 8
+  },
+  "3340": {
+   "vector": 6,
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "4625": {
+   "vector": 7,
+   "keyword": 10,
+   "hybrid": 4
+  },
+  "5927": {
+   "vector": 8,
+   "hybrid": 9
+  },
+  "4421": {
+   "vector": 9,
+   "keyword": 4,
+   "hybrid": 2
+  },
+  "2459": {
+   "vector": 10
+  },
+  "4525": {
+   "keyword": 1,
+   "hybrid": 3
+  },
+  "3858": {
+   "keyword": 3
+  },
+  "4484": {
+   "keyword": 5,
+   "hybrid": 5
+  },
+  "5668": {
+   "keyword": 6,
+   "hybrid": 6
+  },
+  "2793": {
+   "keyword": 7
+  },
+  "2921": {
+   "keyword": 8
+  },
+  "5802": {
+   "keyword": 9
+  },
+  "4463": {
+   "hybrid": 7
+  }
+ },
+ "q09": {
+  "5477": {
+   "vector": 1,
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "5783": {
+   "vector": 2,
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "529": {
+   "vector": 3,
+   "keyword": 7,
+   "hybrid": 3
+  },
+  "2591": {
+   "vector": 4
+  },
+  "5222": {
+   "vector": 5
+  },
+  "4144": {
+   "vector": 6,
+   "hybrid": 7
+  },
+  "1051": {
+   "vector": 7,
+   "hybrid": 6
+  },
+  "2517": {
+   "vector": 8
+  },
+  "3782": {
+   "vector": 9,
+   "hybrid": 10
+  },
+  "6038": {
+   "vector": 10
+  },
+  "5341": {
+   "keyword": 1,
+   "hybrid": 4
+  },
+  "563": {
+   "keyword": 4
+  },
+  "2239": {
+   "keyword": 5,
+   "hybrid": 5
+  },
+  "2394": {
+   "keyword": 6
+  },
+  "2545": {
+   "keyword": 8,
+   "hybrid": 8
+  },
+  "4468": {
+   "keyword": 9
+  },
+  "3529": {
+   "keyword": 10
+  },
+  "4454": {
+   "hybrid": 9
+  }
+ },
+ "q10": {
+  "4907": {
+   "vector": 1,
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "4956": {
+   "vector": 2,
+   "hybrid": 7
+  },
+  "4363": {
+   "vector": 3,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "4595": {
+   "vector": 4
+  },
+  "4969": {
+   "vector": 5,
+   "hybrid": 5
+  },
+  "2835": {
+   "vector": 6
+  },
+  "3204": {
+   "vector": 7,
+   "hybrid": 4
+  },
+  "5201": {
+   "vector": 8
+  },
+  "4051": {
+   "vector": 9
+  },
+  "4048": {
+   "vector": 10
+  },
+  "2654": {
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "4908": {
+   "keyword": 4
+  },
+  "643": {
+   "keyword": 5
+  },
+  "5078": {
+   "keyword": 6,
+   "hybrid": 9
+  },
+  "5079": {
+   "keyword": 7,
+   "hybrid": 10
+  },
+  "2655": {
+   "keyword": 8
+  },
+  "5085": {
+   "keyword": 9
+  },
+  "438": {
+   "keyword": 10
+  },
+  "5277": {
+   "hybrid": 6
+  },
+  "5164": {
+   "hybrid": 8
+  }
+ },
+ "q11": {
+  "2931": {
+   "vector": 1,
+   "hybrid": 2
+  },
+  "2736": {
+   "vector": 2,
+   "keyword": 5,
+   "hybrid": 1
+  },
+  "2583": {
+   "vector": 3,
+   "hybrid": 4
+  },
+  "4424": {
+   "vector": 4
+  },
+  "381": {
+   "vector": 5
+  },
+  "5870": {
+   "vector": 6
+  },
+  "3130": {
+   "vector": 7,
+   "hybrid": 5
+  },
+  "3115": {
+   "vector": 8,
+   "hybrid": 9
+  },
+  "3745": {
+   "vector": 9,
+   "hybrid": 7
+  },
+  "4339": {
+   "vector": 10
+  },
+  "5325": {
+   "keyword": 1
+  },
+  "4495": {
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "2218": {
+   "keyword": 3
+  },
+  "4288": {
+   "keyword": 4
+  },
+  "2145": {
+   "keyword": 6
+  },
+  "568": {
+   "keyword": 7,
+   "hybrid": 8
+  },
+  "452": {
+   "keyword": 8,
+   "hybrid": 6
+  },
+  "4942": {
+   "keyword": 9,
+   "hybrid": 10
+  },
+  "5965": {
+   "keyword": 10
+  }
+ },
+ "q12": {
+  "206": {
+   "vector": 1
+  },
+  "2835": {
+   "vector": 2,
+   "keyword": 7,
+   "hybrid": 3
+  },
+  "4861": {
+   "vector": 3,
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "4105": {
+   "vector": 4,
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "4862": {
+   "vector": 5,
+   "keyword": 8,
+   "hybrid": 4
+  },
+  "4969": {
+   "vector": 6
+  },
+  "2897": {
+   "vector": 7
+  },
+  "424": {
+   "vector": 8,
+   "keyword": 10,
+   "hybrid": 6
+  },
+  "1041": {
+   "vector": 9,
+   "hybrid": 8
+  },
+  "2225": {
+   "vector": 10
+  },
+  "3908": {
+   "keyword": 1,
+   "hybrid": 5
+  },
+  "3274": {
+   "keyword": 4,
+   "hybrid": 7
+  },
+  "2655": {
+   "keyword": 5
+  },
+  "4251": {
+   "keyword": 6,
+   "hybrid": 10
+  },
+  "4990": {
+   "keyword": 9
+  },
+  "797": {
+   "hybrid": 9
+  }
+ },
+ "q13": {
+  "5361": {
+   "vector": 1,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "4755": {
+   "vector": 2,
+   "hybrid": 2
+  },
+  "5935": {
+   "vector": 3
+  },
+  "4768": {
+   "vector": 4
+  },
+  "4444": {
+   "vector": 5
+  },
+  "452": {
+   "vector": 6
+  },
+  "4607": {
+   "vector": 7
+  },
+  "2471": {
+   "vector": 8
+  },
+  "4942": {
+   "vector": 9
+  },
+  "5589": {
+   "vector": 10
+  },
+  "5478": {
+   "keyword": 2,
+   "hybrid": 9
+  },
+  "5480": {
+   "keyword": 3,
+   "hybrid": 10
+  },
+  "3635": {
+   "keyword": 4,
+   "hybrid": 3
+  },
+  "401": {
+   "keyword": 5
+  },
+  "4380": {
+   "keyword": 6
+  },
+  "5731": {
+   "keyword": 7
+  },
+  "604": {
+   "keyword": 8
+  },
+  "2334": {
+   "keyword": 9
+  },
+  "5555": {
+   "keyword": 10
+  },
+  "5450": {
+   "hybrid": 4
+  },
+  "5590": {
+   "hybrid": 5
+  },
+  "5609": {
+   "hybrid": 6
+  },
+  "6051": {
+   "hybrid": 7
+  },
+  "2176": {
+   "hybrid": 8
+  }
+ },
+ "q14": {
+  "3220": {
+   "vector": 1
+  },
+  "2619": {
+   "vector": 2
+  },
+  "2315": {
+   "vector": 3,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "3717": {
+   "vector": 4
+  },
+  "4451": {
+   "vector": 5,
+   "keyword": 5,
+   "hybrid": 3
+  },
+  "3845": {
+   "vector": 6,
+   "hybrid": 10
+  },
+  "2570": {
+   "vector": 7,
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "779": {
+   "vector": 8
+  },
+  "5419": {
+   "vector": 9,
+   "hybrid": 8
+  },
+  "352": {
+   "vector": 10
+  },
+  "602": {
+   "keyword": 2,
+   "hybrid": 7
+  },
+  "3704": {
+   "keyword": 4,
+   "hybrid": 4
+  },
+  "5862": {
+   "keyword": 6,
+   "hybrid": 5
+  },
+  "2084": {
+   "keyword": 7
+  },
+  "3041": {
+   "keyword": 8,
+   "hybrid": 9
+  },
+  "3392": {
+   "keyword": 9
+  },
+  "3512": {
+   "keyword": 10
+  },
+  "2414": {
+   "hybrid": 6
+  }
+ },
+ "q15": {
+  "3693": {
+   "vector": 1
+  },
+  "277": {
+   "vector": 2
+  },
+  "806": {
+   "vector": 3
+  },
+  "5201": {
+   "vector": 4,
+   "keyword": 10,
+   "hybrid": 1
+  },
+  "2398": {
+   "vector": 5,
+   "hybrid": 9
+  },
+  "4985": {
+   "vector": 6,
+   "keyword": 8,
+   "hybrid": 2
+  },
+  "4984": {
+   "vector": 7,
+   "keyword": 7,
+   "hybrid": 3
+  },
+  "534": {
+   "vector": 8
+  },
+  "4028": {
+   "vector": 9
+  },
+  "5054": {
+   "vector": 10,
+   "hybrid": 6
+  },
+  "5837": {
+   "keyword": 1,
+   "hybrid": 5
+  },
+  "4194": {
+   "keyword": 2
+  },
+  "494": {
+   "keyword": 3
+  },
+  "5373": {
+   "keyword": 4,
+   "hybrid": 4
+  },
+  "4125": {
+   "keyword": 5
+  },
+  "4032": {
+   "keyword": 6
+  },
+  "3196": {
+   "keyword": 9,
+   "hybrid": 10
+  },
+  "3625": {
+   "hybrid": 7
+  },
+  "5560": {
+   "hybrid": 8
+  }
+ },
+ "q16": {
+  "2206": {
+   "vector": 1,
+   "hybrid": 4
+  },
+  "2791": {
+   "vector": 2,
+   "hybrid": 7
+  },
+  "4435": {
+   "vector": 3,
+   "hybrid": 10
+  },
+  "5369": {
+   "vector": 4
+  },
+  "5431": {
+   "vector": 5
+  },
+  "2105": {
+   "vector": 6
+  },
+  "3246": {
+   "vector": 7
+  },
+  "3384": {
+   "vector": 8
+  },
+  "4995": {
+   "vector": 9,
+   "keyword": 4,
+   "hybrid": 1
+  },
+  "3171": {
+   "vector": 10
+  },
+  "3585": {
+   "keyword": 1,
+   "hybrid": 5
+  },
+  "5587": {
+   "keyword": 2,
+   "hybrid": 8
+  },
+  "4259": {
+   "keyword": 3,
+   "hybrid": 9
+  },
+  "467": {
+   "keyword": 5,
+   "hybrid": 2
+  },
+  "5277": {
+   "keyword": 6
+  },
+  "3301": {
+   "keyword": 7
+  },
+  "3320": {
+   "keyword": 8
+  },
+  "3756": {
+   "keyword": 9
+  },
+  "2240": {
+   "keyword": 10
+  },
+  "4636": {
+   "hybrid": 3
+  },
+  "4342": {
+   "hybrid": 6
+  }
+ },
+ "q17": {
+  "348": {
+   "vector": 1
+  },
+  "277": {
+   "vector": 2,
+   "keyword": 6,
+   "hybrid": 1
+  },
+  "4154": {
+   "vector": 3
+  },
+  "3644": {
+   "vector": 4,
+   "keyword": 7,
+   "hybrid": 2
+  },
+  "135": {
+   "vector": 5,
+   "hybrid": 4
+  },
+  "5364": {
+   "vector": 6,
+   "hybrid": 6
+  },
+  "2303": {
+   "vector": 7
+  },
+  "5312": {
+   "vector": 8,
+   "keyword": 10,
+   "hybrid": 3
+  },
+  "5027": {
+   "vector": 9
+  },
+  "764": {
+   "vector": 10,
+   "hybrid": 8
+  },
+  "4994": {
+   "keyword": 1
+  },
+  "4929": {
+   "keyword": 2
+  },
+  "4930": {
+   "keyword": 3
+  },
+  "5621": {
+   "keyword": 4
+  },
+  "3328": {
+   "keyword": 5
+  },
+  "4097": {
+   "keyword": 8
+  },
+  "3803": {
+   "keyword": 9
+  },
+  "4375": {
+   "hybrid": 5
+  },
+  "5189": {
+   "hybrid": 7
+  },
+  "5072": {
+   "hybrid": 9
+  },
+  "2089": {
+   "hybrid": 10
+  }
+ },
+ "q18": {
+  "4442": {
+   "vector": 1,
+   "hybrid": 6
+  },
+  "2427": {
+   "vector": 2,
+   "hybrid": 10
+  },
+  "2700": {
+   "vector": 3,
+   "hybrid": 2
+  },
+  "2478": {
+   "vector": 4,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "4682": {
+   "vector": 5,
+   "hybrid": 5
+  },
+  "3783": {
+   "vector": 6
+  },
+  "1069": {
+   "vector": 7,
+   "hybrid": 4
+  },
+  "314": {
+   "vector": 8
+  },
+  "4494": {
+   "vector": 9
+  },
+  "2973": {
+   "vector": 10
+  },
+  "2507": {
+   "keyword": 2,
+   "hybrid": 7
+  },
+  "4428": {
+   "keyword": 3,
+   "hybrid": 9
+  },
+  "5622": {
+   "keyword": 4
+  },
+  "4518": {
+   "keyword": 5
+  },
+  "4181": {
+   "keyword": 6
+  },
+  "688": {
+   "keyword": 7
+  },
+  "5897": {
+   "keyword": 8,
+   "hybrid": 3
+  },
+  "5775": {
+   "keyword": 9
+  },
+  "408": {
+   "keyword": 10
+  },
+  "770": {
+   "hybrid": 8
+  }
+ },
+ "q19": {
+  "5447": {
+   "vector": 1
+  },
+  "3982": {
+   "vector": 2
+  },
+  "3683": {
+   "vector": 3,
+   "hybrid": 3
+  },
+  "2471": {
+   "vector": 4
+  },
+  "3510": {
+   "vector": 5,
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "1016": {
+   "vector": 6
+  },
+  "6015": {
+   "vector": 7
+  },
+  "4244": {
+   "vector": 8,
+   "hybrid": 4
+  },
+  "3194": {
+   "vector": 9
+  },
+  "4497": {
+   "vector": 10
+  },
+  "3051": {
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5647": {
+   "keyword": 3
+  },
+  "5937": {
+   "keyword": 4
+  },
+  "2112": {
+   "keyword": 5
+  },
+  "3406": {
+   "keyword": 6,
+   "hybrid": 6
+  },
+  "5648": {
+   "keyword": 7
+  },
+  "4005": {
+   "keyword": 8
+  },
+  "3043": {
+   "keyword": 9
+  },
+  "4643": {
+   "keyword": 10
+  },
+  "4243": {
+   "hybrid": 5
+  },
+  "5596": {
+   "hybrid": 7
+  },
+  "1050": {
+   "hybrid": 8
+  },
+  "4556": {
+   "hybrid": 9
+  },
+  "2525": {
+   "hybrid": 10
+  }
+ },
+ "q20": {
+  "2777": {
+   "vector": 1,
+   "hybrid": 8
+  },
+  "4306": {
+   "vector": 2,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5924": {
+   "vector": 3,
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "5269": {
+   "vector": 4,
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5407": {
+   "vector": 5,
+   "keyword": 10,
+   "hybrid": 6
+  },
+  "3840": {
+   "vector": 6,
+   "hybrid": 9
+  },
+  "2375": {
+   "vector": 7
+  },
+  "5338": {
+   "vector": 8,
+   "keyword": 5,
+   "hybrid": 4
+  },
+  "2991": {
+   "vector": 9
+  },
+  "4643": {
+   "vector": 10
+  },
+  "5219": {
+   "keyword": 4,
+   "hybrid": 5
+  },
+  "3510": {
+   "keyword": 6,
+   "hybrid": 7
+  },
+  "3566": {
+   "keyword": 7
+  },
+  "3681": {
+   "keyword": 8
+  },
+  "4523": {
+   "keyword": 9
+  },
+  "406": {
+   "hybrid": 10
+  }
+ },
+ "q21": {
+  "2888": {
+   "vector": 1,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "3540": {
+   "vector": 2,
+   "keyword": 5,
+   "hybrid": 2
+  },
+  "5189": {
+   "vector": 3,
+   "hybrid": 9
+  },
+  "3323": {
+   "vector": 4,
+   "hybrid": 10
+  },
+  "1013": {
+   "vector": 5
+  },
+  "3213": {
+   "vector": 6
+  },
+  "2996": {
+   "vector": 7
+  },
+  "2843": {
+   "vector": 8
+  },
+  "4580": {
+   "vector": 9
+  },
+  "5696": {
+   "vector": 10
+  },
+  "2874": {
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "3610": {
+   "keyword": 3,
+   "hybrid": 8
+  },
+  "4540": {
+   "keyword": 4
+  },
+  "4769": {
+   "keyword": 6,
+   "hybrid": 5
+  },
+  "922": {
+   "keyword": 7,
+   "hybrid": 4
+  },
+  "544": {
+   "keyword": 8
+  },
+  "2508": {
+   "keyword": 9
+  },
+  "3361": {
+   "keyword": 10
+  },
+  "3915": {
+   "hybrid": 6
+  },
+  "3803": {
+   "hybrid": 7
+  }
+ },
+ "q22": {
+  "5243": {
+   "vector": 1,
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "3256": {
+   "vector": 2,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "3847": {
+   "vector": 3,
+   "hybrid": 3
+  },
+  "3714": {
+   "vector": 4,
+   "hybrid": 5
+  },
+  "4570": {
+   "vector": 5
+  },
+  "2365": {
+   "vector": 6,
+   "hybrid": 4
+  },
+  "4576": {
+   "vector": 7
+  },
+  "122": {
+   "vector": 8,
+   "hybrid": 6
+  },
+  "2397": {
+   "vector": 9
+  },
+  "775": {
+   "vector": 10,
+   "hybrid": 8
+  },
+  "4313": {
+   "keyword": 3,
+   "hybrid": 7
+  },
+  "5056": {
+   "keyword": 4
+  },
+  "5518": {
+   "keyword": 5
+  },
+  "5801": {
+   "keyword": 6
+  },
+  "4938": {
+   "keyword": 7
+  },
+  "2662": {
+   "keyword": 8,
+   "hybrid": 10
+  },
+  "3021": {
+   "keyword": 9
+  },
+  "3418": {
+   "keyword": 10
+  },
+  "5044": {
+   "hybrid": 9
+  }
+ },
+ "q23": {
+  "561": {
+   "vector": 1,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "374": {
+   "vector": 2,
+   "keyword": 4,
+   "hybrid": 2
+  },
+  "2110": {
+   "vector": 3,
+   "keyword": 9,
+   "hybrid": 4
+  },
+  "966": {
+   "vector": 4,
+   "keyword": 8,
+   "hybrid": 6
+  },
+  "5435": {
+   "vector": 5,
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "399": {
+   "vector": 6,
+   "keyword": 6,
+   "hybrid": 7
+  },
+  "5442": {
+   "vector": 7
+  },
+  "417": {
+   "vector": 8,
+   "keyword": 7,
+   "hybrid": 9
+  },
+  "5397": {
+   "vector": 9,
+   "keyword": 3,
+   "hybrid": 5
+  },
+  "5301": {
+   "vector": 10,
+   "keyword": 5,
+   "hybrid": 8
+  },
+  "3263": {
+   "keyword": 10
+  },
+  "3151": {
+   "hybrid": 10
+  }
+ },
+ "q24": {
+  "2606": {
+   "vector": 1,
+   "hybrid": 1
+  },
+  "5950": {
+   "vector": 2,
+   "hybrid": 2
+  },
+  "5046": {
+   "vector": 3,
+   "hybrid": 3
+  },
+  "4653": {
+   "vector": 4,
+   "hybrid": 4
+  },
+  "4830": {
+   "vector": 5,
+   "hybrid": 5
+  },
+  "3321": {
+   "vector": 6,
+   "hybrid": 6
+  },
+  "4755": {
+   "vector": 7,
+   "hybrid": 7
+  },
+  "3173": {
+   "vector": 8,
+   "hybrid": 8
+  },
+  "275": {
+   "vector": 9,
+   "hybrid": 9
+  },
+  "2287": {
+   "vector": 10,
+   "hybrid": 10
+  }
+ },
+ "q25": {
+  "3871": {
+   "vector": 1
+  },
+  "5601": {
+   "vector": 2,
+   "hybrid": 10
+  },
+  "2261": {
+   "vector": 3,
+   "keyword": 6,
+   "hybrid": 2
+  },
+  "2243": {
+   "vector": 4,
+   "keyword": 7,
+   "hybrid": 3
+  },
+  "5063": {
+   "vector": 5,
+   "hybrid": 4
+  },
+  "594": {
+   "vector": 6,
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "3238": {
+   "vector": 7
+  },
+  "747": {
+   "vector": 8,
+   "hybrid": 7
+  },
+  "2569": {
+   "vector": 9,
+   "keyword": 9,
+   "hybrid": 6
+  },
+  "318": {
+   "vector": 10
+  },
+  "5068": {
+   "keyword": 2,
+   "hybrid": 8
+  },
+  "5435": {
+   "keyword": 3,
+   "hybrid": 5
+  },
+  "687": {
+   "keyword": 4
+  },
+  "503": {
+   "keyword": 5
+  },
+  "404": {
+   "keyword": 8
+  },
+  "2872": {
+   "keyword": 10
+  },
+  "584": {
+   "hybrid": 9
+  }
+ }
+}
