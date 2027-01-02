@@ -2,10 +2,12 @@ import logging
 import os
 import tempfile
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 import psycopg
 from fastapi import APIRouter, FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from google.genai import errors as genai_errors
 from pydantic import BaseModel, Field
 
@@ -16,6 +18,7 @@ from matching import search_for_profile
 from parse_resume import ResumeParseError, ResumeProfile, extract_resume_text, parse_resume_text
 
 MAX_UPLOAD_BYTES = 5 * 1024 * 1024
+FRONTEND_DIR = Path(__file__).parent / "frontend"
 SNIPPET_CHARS = 400
 
 log = logging.getLogger("joblens")
@@ -165,3 +168,5 @@ def job_fit(job_id: int, req: FitRequest):
     return FitResponse(job_id=job_id, **result)
 app.include_router(router)
 
+if FRONTEND_DIR.is_dir():
+    app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True), name="frontend")
