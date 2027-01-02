@@ -1,6 +1,7 @@
 import logging
 import os
 import tempfile
+import re
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -74,6 +75,22 @@ def job_meta(conn, job_ids):
         cur.execute("select id, url, remote_allowed from jobs where id = any(%s::bigint[])", (job_ids,))
         return {row[0]: (row[1], row[2]) for row in cur.fetchall()}
 
+def clip_to_sentence(text, limit=SNIPPET_CHARS, slack=200):
+    """Cuts text to next nearest fullstop"""
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    head = text[:limit].rstrip()
+    if head[-1] in ".!?":
+        return head
+    end = re.search(r"[.!?](?=\s|$)|\n", text[limit:limit + slack])
+    if end:
+        return text[:limit + end.end()].strip()
+    back = max(head.rfind(". "), head.rfind("! "), head.rfind("? "))
+    if back >= limit // 2:
+        return head[:back + 1]
+    return head.rsplit(" ", 1)[0] + "…"
+
 def to_job_match(job, meta):
     url, remote = meta.get(job["job_id"], (None, False))
     chunk = job["evidence"][0]
@@ -86,7 +103,7 @@ def to_job_match(job, meta):
         remote_allowed=bool(remote),
         score=job["score"],
         level_notes=job["level_note"],
-        snippet=Snippet(chunk_id=chunk["chunk_id"], text=chunk["content"].split("\n", 1)[-1][:SNIPPET_CHARS]),
+        snippet=Snippet(chunk_id=chunk["chunk_id"], text=clip_to_sentence(chunk["content"].split("\n", 1)[-1])),
         also_posted_as=job["duplicate_job_ids"],
     )
 
