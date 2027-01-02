@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobLens: find jobs that fit your resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>JobLens</h1>
+    <p class="tagline">Upload your resume, see matching jobs, and find out which skills each one would ask you to add.</p>
+    <p class="muted">Your resume is not stored. Its text is sent to Google Gemini to extract your skills.</p>
+  </header>
+
+  <section class="card" aria-labelledby="upload-heading">
+    <h2 id="upload-heading">1. Upload your resume</h2>
+    <form id="upload-form">
+      <label class="dropzone" id="dropzone" for="file">
+        <span id="file-label">Drop a PDF here or click to choose one (max 5 MB)</span>
+        <input id="file" type="file" accept="application/pdf,.pdf">
+      </label>
+      <button type="submit" id="submit-btn">Find jobs</button>
+    </form>
+  </section>
+
+  <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+  <div id="error" class="error" role="alert" hidden></div>
+
+  <section id="profile-section" class="card" aria-labelledby="profile-heading" hidden>
+    <h2 id="profile-heading">2. Your profile <small>edit anything that looks wrong, then update the results</small></h2>
+
+    <div class="field">
+      <label for="level">Experience level</label>
+      <select id="level">
+        <option value="internship">Internship / student</option>
+        <option value="entry-level">Entry-level</option>
+        <option value="mid-level">Mid-level</option>
+        <option value="senior">Senior</option>
+        <option value="unknown">Not sure</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <span class="label" id="roles-label">Target roles <small>(up to 3)</small></span>
+      <div class="chip-editor" data-key="target_roles" data-noun="role" aria-labelledby="roles-label">
+        <ul class="chips"></ul>
+        <div class="add-row"><input type="text" placeholder="Add a role" aria-label="Add a role"><button type="button">Add</button></div>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="label" id="skills-label">Skills <small>(up to 40)</small></span>
+      <div class="chip-editor" data-key="skills" data-noun="skill" aria-labelledby="skills-label">
+        <ul class="chips"></ul>
+        <div class="add-row"><input type="text" placeholder="Add a skill" aria-label="Add a skill"><button type="button">Add</button></div>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="label" id="domains-label">Areas of interest <small>(up to 5)</small></span>
+      <div class="chip-editor" data-key="domains" data-noun="area" aria-labelledby="domains-label">
+        <ul class="chips"></ul>
+        <div class="add-row"><input type="text" placeholder="Add an area" aria-label="Add an area"><button type="button">Add</button></div>
+      </div>
+    </div>
+
+    <button type="button" id="update-btn">Update results</button>
+  </section>
+
+  <section id="results-section" aria-labelledby="results-heading" hidden>
+    <h2 id="results-heading">3. Matching jobs</h2>
+    <p id="queries-note" class="muted"></p>
+    <ol id="jobs" class="jobs"></ol>
+  </section>
+</main>
+</body>
+</html>
